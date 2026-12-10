@@ -1,7 +1,7 @@
 ---
 slug: /pages/ii-ug-college-policies/ug-policies/academics/course-reg-course-conduct
 title: B.1.f. Course Registration and Conduct of Courses
-date: 09/10/2026
+date: 12/10/2026
 ---
 #### **1. Registration Procedure**
 
@@ -53,7 +53,7 @@ Students may not add a course after the deadline. Petitions for exceptions to th
 
 A student may withdraw from a course without receiving a failing grade up to the end of the eighth week of classes.  In the case of half-credit courses running for the second half of the fall or spring semester, students may drop the class in accordance with a schedule announced by the Office of the Registrar. Students may not drop a course in which they have a pending academic integrity violation.
 
-After the drop deadline, a student may petition the Administration Committee in writing to withdraw from a course for exceptional personal reasons, which may include but are not limited to significant injuries and non-chronic illnesses. The petition should be endorsed by the student's Class Dean. Students may petition the Disability Resource Center staff to withdraw from a course for reasons based on a documented disability. If permission is granted, the course will be removed from the student's transcript; if it is denied, the student will remain on the roster for that course. Withdrawals for other reasons are not permitted after the end of the eighth week of classes. A student may also petition the Administration Committee to correct the student's enrollment if the student provides written confirmation from the instructor that the student did not attend the class. If permission is granted, a charge of $50 per dropped course will be assessed. A student who fails to complete the work of a course will receive a failing grade in that course.
+After the drop deadline, a student may petition the Administration Committee in writing to withdraw from a course for exceptional personal reasons, which may include but are not limited to significant injuries and non-chronic illnesses. The petition should be endorsed by the student's Class Dean. If permission is granted, the course will be removed from the student's transcript; if it is denied, the student will remain on the roster for that course. Withdrawals for other reasons are not permitted after the end of the eighth week of classes. A student may also petition the Administration Committee to correct the student's enrollment if the student provides written confirmation from the instructor that the student did not attend the class. If permission is granted, a charge of $50 per dropped course will be assessed. A student who fails to complete the work of a course will receive a failing grade in that course.
 
 During winter term, course changes are made by the same procedures, but the add/drop period ends at the end of the third day of classes during the winter term. Requests to add a winter term course after this deadline are automatically charged the late fee of $50.
 
