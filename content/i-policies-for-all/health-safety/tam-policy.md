@@ -1,13 +1,13 @@
 ---
 slug: /pages/i-policies-for-all/health-safety/tam-policy
 title: C.2. Threat Assessment and Response Policy
-date: 08/18/2025
+date: 12/16/2026
 ---
-*   [**Introduction**](#i-introduction--purpose)
-*   [**Threat Assessment Team**](#ii-threat-assessment-team)
-*   [**Reporting Potential Threats**](#iiireporting-potential-threats)
-*   [**Confidentiality**](#ivconfidentiality)
-*   [**Retaliation**](#vretaliation)
+* [**Introduction**](#i-introduction--purpose)
+* [**Threat Assessment Team**](#ii-threat-assessment-team)
+* [**Reporting Potential Threats**](#iiireporting-potential-threats)
+* [**Confidentiality**](#ivconfidentiality)
+* [**Retaliation**](#vretaliation)
 
 ---
 
@@ -27,11 +27,32 @@ The Institute TAM is co-chaired by the Associate Dean of Student Services and th
 
 **Vermont TAM**
 
-<table><tbody><tr><td>Contact</td><td>Title</td><td>Email</td><td>Phone</td></tr><tr><td>Demitria Kirby</td><td>TAM Chair, Assoc. VP of Safety</td><td><a href="mailto:dkirby@middlebury.edu">dkirby@middlebury.edu</a>&nbsp;</td><td>802.443.5201</td></tr><tr><td>Dan Gaiotti</td><td>Assoc. Dir. of Public Safety</td><td><a href="mailto:dgaiotti@middlebury.edu">dgaiotti@middlebury.edu</a></td><td>802.443.5873</td></tr><tr><td>Rick Whitney</td><td>Lieutenant&nbsp;</td><td><a href="mailto:rwhitney@middlebury.edu">rwhitney@middlebury.edu</a></td><td>802.443.5836</td></tr><tr><td>Pete Brown</td><td>Emergency Management Coordinator</td><td><a href="mailto:peterb@middlebury.edu">peterb@middlebury.edu</a></td><td>802.443.5996</td></tr><tr><td>Smita Ruzicka</td><td>VP for Student Affairs</td><td><a href="mailto:sruzicka@middlebury.edu">sruzicka@middlebury.edu</a></td><td>802.443.2465</td></tr><tr><td>Sue Ritter</td><td>Chief of Staff, Deputy Counsel and Risk Officer, and Assoc. Sec. of the Corp.</td><td><a href="mailto:sritter@middlebury.edu">sritter@middlebury.edu</a></td><td>802.443.3289</td></tr><tr><td>Sheila Cameron</td><td>Director of Strategic Initiatives</td><td><a href="mailto:scameron@middlebury.edu">scameron@middlebury.edu</a>&nbsp;</td><td>802.443.5190</td></tr><tr><td>Barbara McCall</td><td>Assoc. VP of Student Health &amp; Wellbeing</td><td><a href="mailto:bmccall@middlebury.edu">bmccall@middlebury.edu</a></td><td>802.443.5361</td></tr><tr><td>Chris Norris</td><td>VP of Information Technology - Chief Information Officer</td><td><a href="mailto:cnorris@middlebury.edu">cnorris@middlebury.edu</a></td><td>802.443.5480</td></tr><tr><td>Derek Doucet</td><td>Associate Vice President of Student Affairs for the Institute and Schools</td><td><a href="mailto:ddoucet@middlebury.edu">ddoucet@middlebury.edu</a></td><td>802.443.3108</td></tr><tr><td>Joe Russell</td><td>Associate Vice President &amp; Dean of Students</td><td><a href="mailto:joer@middlebury.edu">joer@middlebury.edu</a></td><td>802.443.3417</td></tr><tr><td>Butterfly Boire</td><td>Civil Rights &amp; Title IX Coordinator</td><td><a href="mailto:bboire@middlebury.edu">bboire@middlebury.edu</a></td><td>802.443.2147</td></tr><tr><td>Taryn Moran</td><td>Deputy Civil Rights &amp; Title IX Coordinator</td><td><a href="mailto:tarynm@middlebury.edu">tarynm@middlebury.edu</a></td><td>802.443.5840</td></tr></tbody></table>
+|                 |                                                                           |                                                            |              |
+| --------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------- | ------------ |
+| Contact         | Title                                                                     | Email                                                      | Phone        |
+| Demitria Kirby  | TAM Chair, Assoc. VP of Safety                                            | [dkirby@middlebury.edu](mailto:dkirby@middlebury.edu)      | 802.443.5201 |
+| Dan Gaiotti     | Assoc. Dir. of Public Safety                                              | [dgaiotti@middlebury.edu](mailto:dgaiotti@middlebury.edu)  | 802.443.5873 |
+| Rick Whitney    | Lieutenant                                                                | [rwhitney@middlebury.edu](mailto:rwhitney@middlebury.edu)  | 802.443.5836 |
+| Pete Brown      | Emergency Management Coordinator                                          | [peterb@middlebury.edu](mailto:peterb@middlebury.edu)      | 802.443.5996 |
+| Smita Ruzicka   | VP for Student Affairs                                                    | [sruzicka@middlebury.edu](mailto:sruzicka@middlebury.edu)  | 802.443.2465 |
+| Sheila Cameron  | Associate Vice President for People Experience                            | [scameron@middlebury.edu](mailto:scameron@middlebury.edu)  | 802.443.5190 |
+| Barbara McCall  | Assoc. VP of Student Health & Wellbeing                                   | [bmccall@middlebury.edu](mailto:bmccall@middlebury.edu)    | 802.443.5361 |
+| Chris Norris    | VP of Information Technology - Chief Information Officer                  | [cnorris@middlebury.edu](mailto:cnorris@middlebury.edu)    | 802.443.5480 |
+| Derek Doucet    | Associate Vice President of Student Affairs for the Institute and Schools | [ddoucet@middlebury.edu](mailto:ddoucet@middlebury.edu)    | 802.443.3108 |
+| Joe Russell     | Associate Vice President & Dean of Students                               | [joer@middlebury.edu](mailto:joer@middlebury.edu)          | 802.443.3417 |
+| Butterfly Boire | Civil Rights & Title IX Coordinator                                       | [bboire@middlebury.edu](mailto:bboire@middlebury.edu)      | 802.443.2147 |
 
 **California TAM**
 
-<table><tbody><tr><td>Contact</td><td>Title</td><td>Email</td><td>Phone</td></tr><tr><td>Ashley Arrocha</td><td>Co-Chair, Associate Dean of Student Services</td><td><a href="mailto:aarrocha@middlebury.edu">aarrocha@middlebury.edu</a></td><td>831.647.4654</td></tr><tr><td>Stacy Roth</td><td>Director of Operations</td><td><a href="mailto:sroth@middlebury.edu">sroth@middlebury.edu</a></td><td>831.647.3513</td></tr><tr><td>Betcie Daniels</td><td>Campus Security Manager</td><td><a href="mailto:bdaniels@middlebury.edu">bdaniels@middlebury.edu</a></td><td>831.647.4153</td></tr><tr><td>Sierra Abukins</td><td>Director of Communications</td><td><a href="mailto:sabukins@middlebury.edu">sabukins@middlebury.edu</a></td><td>831.647.6606</td></tr><tr><td>MaxJulian Ham</td><td>Assistant Director of Residential Life</td><td><a href="mailto:mham@middlebury.edu">mham@middlebury.edu</a></td><td>831.647.6442</td></tr><tr><td>Gustavo Carvalho</td><td>Systems Engineer II, Information Technology</td><td><a href="mailto:gcarvalh@middlebury.edu">gcarvalh@middlebury.edu</a></td><td>831.647.6658</td></tr></tbody></table>
+|                  |                                              |                                                           |              |
+| ---------------- | -------------------------------------------- | --------------------------------------------------------- | ------------ |
+| Contact          | Title                                        | Email                                                     | Phone        |
+| Ashley Arrocha   | Co-Chair, Associate Dean of Student Services | [aarrocha@middlebury.edu](mailto:aarrocha@middlebury.edu) | 831.647.4654 |
+| Stacy Roth       | Director of Operations                       | [sroth@middlebury.edu](mailto:sroth@middlebury.edu)       | 831.647.3513 |
+| Betcie Daniels   | Campus Security Manager                      | [bdaniels@middlebury.edu](mailto:bdaniels@middlebury.edu) | 831.647.4153 |
+| Sierra Abukins   | Director of Communications                   | [sabukins@middlebury.edu](mailto:sabukins@middlebury.edu) | 831.647.6606 |
+| MaxJulian Ham    | Assistant Director of Residential Life       | [mham@middlebury.edu](mailto:mham@middlebury.edu)         | 831.647.6442 |
+| Gustavo Carvalho | Systems Engineer II, Information Technology  | [gcarvalh@middlebury.edu](mailto:gcarvalh@middlebury.edu) | 831.647.6658 |
 
 Middlebury’s General Counsel serves as an adviser to both the VT and Institute TAMs and is expected to attend regular as well as _ad hoc_ meetings.
 
@@ -39,7 +60,7 @@ Members of the TAM are identified by name and position here and in other Middleb
 
 #### **III. Reporting Potential Threats**
 
-Anyone who believes that an individual has committed or may commit an act of violence, or otherwise may pose a threat to the health or safety of any member of the Middlebury community should **call the Department of Public Safety immediately at** **802.443.5911 at Middlebury College or Campus Security at 831-647-4153 at the Middlebury Institute**. Members of the Middlebury, Vermont community are also welcome to use this [online reporting form](https://forms.office.com/pages/responsepage.aspx?id=GQq7oXYVHUK-k7On1Lbcqr_v36F22QZGmzP-mFcpy5FUNUdFOUwzNFVMMElKT1NSUDZHTjRaNE0zVyQlQCN0PWcu&route=shorturl) (anonymous option available). **In case of an emergency, please dial 911.**
+Anyone who believes that an individual has committed or may commit an act of violence, or otherwise may pose a threat to the health or safety of any member of the Middlebury community should **call the Department of Public Safety immediately at** **802.443.5911 at Middlebury College or Campus Security at 831-647-4153 at the Middlebury Institute**. Members of the Middlebury, Vermont community are also welcome to use this [online reporting form](https://forms.office.com/pages/responsepage.aspx?id=GQq7oXYVHUK-k7On1Lbcqr_v36F22QZGmzP-mFcpy5FUNUdFOUwzNFVMMElKT1NSUDZHTjRaNE0zVyQlQCN0PWcu\&route=shorturl) (anonymous option available). **In case of an emergency, please dial 911.**
 
 The Chair of a TAM will assess the reported information and determine whether to convene the TAM.
 
